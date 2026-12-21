@@ -1,0 +1,4 @@
+User-agent: *
+Disallow:
+
+Sitemap: https://jaybennett1214.github.io/sitemap.xml
